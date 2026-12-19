@@ -1,9 +1,9 @@
 /* Full-bleed photographic room environments; controls and targets remain layered above. */
 .room-scene.room-loft,.room-scene.room-rooftop,.room-scene.room-garden,.room-scene.room-studio{background-size:cover;background-position:center;background-repeat:no-repeat;animation:room-arrive .7s ease-out both}
-.room-scene.room-loft{background-image:linear-gradient(180deg,#11130f20 0%,transparent 53%,#17161025 100%),url('/assets/room-loft.webp')}
-.room-scene.room-rooftop{background-image:linear-gradient(180deg,#10131c1c 0%,transparent 52%,#11110e25 100%),url('/assets/room-rooftop.webp')}
-.room-scene.room-garden{background-image:linear-gradient(180deg,#10160e20 0%,transparent 55%,#13150e25 100%),url('/assets/room-garden.webp')}
-.room-scene.room-studio{background-image:linear-gradient(180deg,#11101c22 0%,transparent 54%,#1010152c 100%),url('/assets/room-studio.webp')}
+.room-scene.room-loft{background-image:linear-gradient(180deg,#11130f20 0%,transparent 53%,#17161025 100%),url('../assets/room-loft.webp')}
+.room-scene.room-rooftop{background-image:linear-gradient(180deg,#10131c1c 0%,transparent 52%,#11110e25 100%),url('../assets/room-rooftop.webp')}
+.room-scene.room-garden{background-image:linear-gradient(180deg,#10160e20 0%,transparent 55%,#13150e25 100%),url('../assets/room-garden.webp')}
+.room-scene.room-studio{background-image:linear-gradient(180deg,#11101c22 0%,transparent 54%,#1010152c 100%),url('../assets/room-studio.webp')}
 .room-scene.room-loft .sunbeam,.room-scene.room-loft .window,.room-scene.room-loft .wall-art,.room-scene.room-loft .plant,.room-scene.room-loft .shelf,.room-scene.room-loft .floor,.room-scene.room-rooftop .sunbeam,.room-scene.room-rooftop .window,.room-scene.room-rooftop .wall-art,.room-scene.room-rooftop .plant,.room-scene.room-rooftop .shelf,.room-scene.room-rooftop .floor,.room-scene.room-garden .sunbeam,.room-scene.room-garden .window,.room-scene.room-garden .wall-art,.room-scene.room-garden .plant,.room-scene.room-garden .shelf,.room-scene.room-garden .floor,.room-scene.room-studio .sunbeam,.room-scene.room-studio .window,.room-scene.room-studio .wall-art,.room-scene.room-studio .plant,.room-scene.room-studio .shelf,.room-scene.room-studio .floor{display:none}
 .target.breaking{animation:target-launch .48s cubic-bezier(.15,.65,.28,1) forwards;pointer-events:none}
 @keyframes target-launch{0%{transform:translate(0,0) rotate(0) scale(1);opacity:1;filter:brightness(1)}17%{filter:brightness(1.8)}100%{transform:translate(var(--launch-x,25px),var(--launch-y,-50px)) rotate(var(--launch-r,28deg)) scale(.67);opacity:0;filter:brightness(1.3)}}
