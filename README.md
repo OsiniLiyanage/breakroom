@@ -20,8 +20,8 @@ The deployable site is generated in `dist/`. This is a static site and can be ho
 
 ## Controls
 
-- The full-width controls now sit above the room scene; choose one of four rooms or select individual props.
-- Free Play lets you break a small roomful at your own pace. Arcade Rush gives you 60 seconds and five active props, continuously replacing broken props until time runs out.
+- Full-width room and tool controls sit above the play area; props are selected and launched automatically, not chosen from a menu.
+- Free Play lets you break room props at your own pace. Arcade Rush gives you 60 seconds, launches props in arcs, and continuously spawns more (up to eight on screen). Miss four props and the run ends.
 - Choose Fist, Hammer, Slice, or Bomb; keyboard shortcuts are 1–4. Bombs damage nearby targets together.
 - Each prop takes repeated hits before it breaks; damage marks build with each impact. Slice by dragging across props. Arcade scores and personal best are shown in the HUD.
 - Select a single prop such as Sri Lankan-inspired fictional notes to practice tearing it. Build combos for score multipliers.
