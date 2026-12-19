@@ -1,6 +1,6 @@
 # BREAKROOM — Digital stress relief
 
-A playful, browser-based digital rage room. Switch environments, choose a tool, and break a small batch of furniture and props in each room. All four rooms use optimized photographic backgrounds; fragile items use custom visual assets and furniture props use dimensional vector art. Everything is fictional and resets automatically—no real people or objects are involved. The training dummy is an inanimate practice prop; the Sri Lankan rupee-inspired notes are clearly marked props, not reproductions of legal tender.
+A playful, browser-based digital rage room. Switch environments, choose a tool, and break a roomful of props. Rooms are drawn in CSS with no background photos; the furniture and targets use isolated, transparent product-style art. Everything is fictional and resets automatically—no real people or objects are involved. The training dummy is an inanimate practice prop; the Sri Lankan rupee-inspired notes are clearly marked props, not reproductions of legal tender.
 
 ## Run locally
 
@@ -24,7 +24,7 @@ The deployable site is generated in `dist/`. This is a static site and can be ho
 - Free Play lets you break room props at your own pace. Arcade Rush gives you 60 seconds, launches props in arcs, and continuously spawns more (up to eight on screen). Miss four props and the run ends.
 - Choose Fist, Hammer, Slice, or Bomb; keyboard shortcuts are 1–4. Bombs damage nearby targets together.
 - Each prop takes repeated hits before it breaks; damage marks build with each impact. Slice by dragging across props. Arcade scores and personal best are shown in the HUD.
-- Select a single prop such as Sri Lankan-inspired fictional notes to practice tearing it. Build combos for score multipliers.
+- Fictional Sri Lankan-inspired prop notes and paper stacks can appear among room targets; build combos for score multipliers.
 - Sound is off by default; optional procedural impact, glass chime and paper-tear effects play when enabled.
 - Reset clears the session score. The next target appears automatically.
 
